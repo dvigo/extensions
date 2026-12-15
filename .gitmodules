@@ -3590,6 +3590,10 @@
 	path = extensions/modelfile
 	url = https://github.com/jackwsmth/modelfile-zed.git
 
+[submodule "extensions/modern-dark-pro"]
+	path = extensions/modern-dark-pro
+	url = https://github.com/dvigo/modern-dark-pro-zed.git
+
 [submodule "extensions/modern-icons"]
 	path = extensions/modern-icons
 	url = https://github.com/BadRat-in/zed-modern-icons.git

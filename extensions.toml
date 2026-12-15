@@ -3679,6 +3679,10 @@ version = "0.0.1"
 submodule = "extensions/modelfile"
 version = "0.0.1"
 
+[modern-dark-pro]
+submodule = "extensions/modern-dark-pro"
+version = "1.1.4"
+
 [modern-icons]
 submodule = "extensions/modern-icons"
 version = "0.7.2"
